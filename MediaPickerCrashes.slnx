@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="MediaPickerCrashes/MediaPickerCrashes.Droid/MediaPickerCrashes.Droid.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="MediaPickerCrashes/MediaPickerCrashes.iOS/MediaPickerCrashes.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="MediaPickerCrashes/MediaPickerCrashes/MediaPickerCrashes.csproj" />
+</Solution>
